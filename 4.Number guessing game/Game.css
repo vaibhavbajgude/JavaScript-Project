@@ -1,0 +1,104 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Full page styling */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+#wrapper {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ffeb3b;
+}
+
+p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+/* Input field */
+#guessField {
+  padding: 10px;
+  width: 70%;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Submit button */
+#subt {
+  background-color: #ffeb3b;
+  color: #333;
+  font-weight: bold;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#subt:hover {
+  background-color: #fff176;
+  transform: scale(1.05);
+}
+
+/* Result display area */
+.resultParas {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 16px;
+}
+
+.lowHi h2 {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+  color: #ffd54f;
+}
+
+/* New game button style */
+.button {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.button h2 {
+  background-color: #ffeb3b;
+  color: #333;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.button h2:hover {
+  background-color: #fff176;
+  transform: scale(1.05);
+}
